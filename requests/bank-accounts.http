@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:8080
+
+### Create a bank account
+# curl -X POST 'http://localhost:8080/api/accounts?customerId=<customer-id>&name=Checking'
+POST {{baseUrl}}/api/accounts?customerId=<customer-id>&name=Checking
+
+### Get one bank account
+# curl 'http://localhost:8080/api/accounts/<account-id>'
+GET {{baseUrl}}/api/accounts/<account-id>
+
+### Get all bank accounts for a customer
+# curl 'http://localhost:8080/api/accounts?customerId=<customer-id>'
+GET {{baseUrl}}/api/accounts?customerId=<customer-id>
+
+### Deposit into a bank account
+# curl -X POST 'http://localhost:8080/api/accounts/<account-id>/deposits?amount=100.00'
+POST {{baseUrl}}/api/accounts/<account-id>/deposits?amount=100.00
+
+### Withdraw from a bank account
+# curl -X POST 'http://localhost:8080/api/accounts/<account-id>/withdrawals?amount=50.00'
+POST {{baseUrl}}/api/accounts/<account-id>/withdrawals?amount=50.00
+
+### Transfer between bank accounts
+# curl -X POST 'http://localhost:8080/api/accounts/<source-account-id>/transfers?targetAccountId=<target-account-id>&amount=25.00'
+POST {{baseUrl}}/api/accounts/<source-account-id>/transfers?targetAccountId=<target-account-id>&amount=25.00

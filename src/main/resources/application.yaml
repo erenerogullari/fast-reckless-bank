@@ -1,3 +1,7 @@
 spring:
   application:
     name: fast-reckless-bank
+
+server:
+  error:
+    include-stacktrace: never
