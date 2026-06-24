@@ -1,0 +1,13 @@
+@baseUrl = http://localhost:8080
+
+### Create a customer
+# curl -X POST 'http://localhost:8080/api/customers?email=person@example.com'
+POST {{baseUrl}}/api/customers?email=person@example.com
+
+### Get all customers
+# curl 'http://localhost:8080/api/customers'
+GET {{baseUrl}}/api/customers
+
+### Get one customer
+# curl 'http://localhost:8080/api/customers/<id>'
+GET {{baseUrl}}/api/customers/<id>
